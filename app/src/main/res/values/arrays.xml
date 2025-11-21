@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Language Options -->
+    <string-array name="language_entries">
+        <item>English</item>
+        <item>Deutsch (German)</item>
+        <item>Français (French)</item>
+        <item>Español (Spanish)</item>
+        <item>العربية (Arabic)</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>en</item>
+        <item>de</item>
+        <item>fr</item>
+        <item>es</item>
+        <item>ar</item>
+    </string-array>
+
+    <!-- Theme Options -->
+    <string-array name="theme_entries">
+        <item>Light</item>
+        <item>Dark</item>
+        <item>System Default</item>
+    </string-array>
+
+    <string-array name="theme_values">
+        <item>light</item>
+        <item>dark</item>
+        <item>system</item>
+    </string-array>
+
+</resources>

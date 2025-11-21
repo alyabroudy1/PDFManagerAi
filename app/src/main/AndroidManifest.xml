@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.pdfmanagerai">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Features -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PDFManagerAI"
+        android:usesCleartextTraffic="false">
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".activities.TimelineActivity"
+            android:exported="true"
+            android:theme="@style/Theme.PDFManagerAI">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Document Detail Activity -->
+        <activity
+            android:name=".activities.DocumentDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.PDFManagerAI" />
+
+        <!-- Scan Activity -->
+        <activity
+            android:name=".activities.ScanActivity"
+            android:exported="false"
+            android:theme="@style/Theme.PDFManagerAI"
+            android:screenOrientation="portrait" />
+
+        <!-- Settings Activity -->
+        <activity
+            android:name=".activities.SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.PDFManagerAI" />
+
+        <!-- Services -->
+        <service
+            android:name=".services.PDFProcessingService"
+            android:exported="false" />
+
+        <service
+            android:name=".services.OCRService"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

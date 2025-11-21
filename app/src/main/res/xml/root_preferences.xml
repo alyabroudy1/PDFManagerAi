@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/pref_title_general">
+
+        <ListPreference
+            android:key="language"
+            android:title="@string/settings_language"
+            android:summary="@string/pref_summary_language"
+            android:entries="@array/language_entries"
+            android:entryValues="@array/language_values"
+            android:defaultValue="en" />
+
+        <ListPreference
+            android:key="theme"
+            android:title="@string/settings_theme"
+            android:entries="@array/theme_entries"
+            android:entryValues="@array/theme_values"
+            android:defaultValue="light" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_title_storage">
+
+        <Preference
+            android:key="storage_info"
+            android:title="@string/settings_storage"
+            android:summary="@string/pref_summary_storage" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_title_general">
+
+        <Preference
+            android:key="about"
+            android:title="@string/settings_about"
+            android:summary="@string/settings_version" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
